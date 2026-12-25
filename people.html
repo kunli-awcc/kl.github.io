@@ -158,6 +158,10 @@
     .theses td.deg  { color: var(--muted); white-space: nowrap; padding-right: 24px; }
     .theses td.name { font-weight: 600; color: var(--heading); white-space: nowrap; padding-right: 32px; }
 
+    /* ============ Alumni ============ */
+    .alumni h3 { font-size: 18px; font-weight: 600; color: var(--heading); margin: 0 0 4px; }
+    .alumni ul + h3 { margin-top: 14px; }
+
     /* ============ Visitors ============ */
     .visitors { list-style: none; }
     .visitors li { margin-bottom: 6px; }
@@ -267,12 +271,6 @@
     <h2>Members</h2>
     <div class="member-grid">
       <div class="member">
-        <a class="photo" href="https://maoyuanli.github.io/" target="_blank"><img src="images/limaoyuan.jpg" alt="Maoyuan Li" onerror="this.style.display='none'" /></a>
-        <div class="member-name">李 茂源</div>
-        <div class="member-name-en">Maoyuan Li</div>
-        <div class="member-role">Researcher</div>
-      </div>
-      <div class="member">
         <div class="photo"><img src="images/lichunxiao.jpg" alt="Chunxiao Li" onerror="this.style.display='none'" /></div>
         <div class="member-name">李 春曉</div>
         <div class="member-name-en">Chunxiao Li</div>
@@ -365,6 +363,17 @@
     </div>
   </section>
   
+
+  <!-- ============ ALUMNI ============
+       Former members. Group by role with <h3>; one <li> per person:
+       name (link), period in the lab, and where they went. -->
+  <section id="alumni" class="alumni">
+    <h2>Alumni</h2>
+    <h3>Researcher</h3>
+    <ul class="visitors">
+      <li><a href="https://maoyuanli.github.io/" target="_blank"><strong>Maoyuan Li</strong></a><span class="period">(2025.12 - 2026.12)</span>, now at Beijing Institute of Technology, China.</li>
+    </ul>
+  </section>
 
   <!-- ============ VISITORS ============ -->
   <section id="visitors">
